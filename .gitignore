@@ -1,0 +1,24 @@
+# 依赖与构建产物
+node_modules/
+dist/
+*.tsbuildinfo
+
+# 环境与密钥（不推）
+.env
+.env.*
+!.env.example
+
+# 本地数据库（不推，含真实业务数据）
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+server/data/
+
+# 日志与临时
+*.log
+.DS_Store
+Thumbs.db
+
+# 保留前端 .gitignore 原有内容（如有）
+# 由 web/ 子目录自带规则补充
